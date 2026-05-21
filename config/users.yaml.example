@@ -1,0 +1,6 @@
+# Copy to config/users.yaml and add each user whose Gmail should be scanned.
+# Each user authenticates once via the OAuth installed-app flow; refresh tokens
+# are stored in tokens/<email>.json (gitignored).
+users:
+  - email: alice.sharma@gmail.com
+  - email: bob.kumar@gmail.com

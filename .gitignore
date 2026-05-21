@@ -1,0 +1,29 @@
+# Secrets & tokens — NEVER commit
+secrets/
+tokens/
+.env
+*.pem
+*.key
+
+# Per-user state (contains Gmail message IDs)
+state/
+
+# Local downloaded PDFs (if a future flag stages them on disk)
+output/
+downloads/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# IDE
+.vscode/
+.idea/

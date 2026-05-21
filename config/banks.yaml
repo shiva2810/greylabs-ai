@@ -1,0 +1,25 @@
+# Known banking / NBFC sender domains. Any email FROM these domains with a PDF
+# attachment is treated as a bank statement. Add to this list to extend coverage.
+# Matching is case-insensitive, on the host part of the From: address (exact host
+# or any subdomain).
+domains:
+  # Indian banks
+  - hdfcbank.bank.in
+  - hdfcbank.com
+  - icicibank.com
+  - sbi.co.in
+  - axisbank.com
+  - kotak.com
+  - yesbank.in
+  - indusind.com
+  - federalbank.co.in
+  - rblbank.com
+  - idfcfirstbank.com
+  - aubank.in
+  # NBFCs
+  - bajajfinserv.in
+  - bajajfinservmarkets.in
+  - tatacapital.com
+  - mahindrafinance.com
+  - hdfclife.in
+  # Add more as needed.
